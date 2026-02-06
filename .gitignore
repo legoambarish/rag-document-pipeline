@@ -1,0 +1,42 @@
+# Output files (generated data - don't commit to repo)
+output/
+
+# Keep the output directory structure but ignore contents
+!output/.gitkeep
+
+# Input files (user's source documents)
+input/
+
+# Keep the input directory structure but ignore contents
+!input/.gitkeep
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter notebooks (if any)
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
